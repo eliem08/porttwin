@@ -16,6 +16,8 @@ The Port of Casablanca handles **~65% of Morocco's foreign trade**. In October 2
 | Truck waiting time | normal | **up to 12 hours** |
 | Gate lanes | 3 | 3 — no appointment system |
 
+> **Honesty note:** the crisis figures above come from Moroccan press and social-media coverage of October 2026, not from an audited port dataset. They are shown as *reported* figures to motivate the demo, and should be checked against the port operator's own data before any business case relies on them.
+
 Five interlocking causes: diverted Tanger Med traffic, record grain imports, importers squatting on containers in-port, slow customs at only 3 gates, and total truck chaos with **no appointment system**.
 
 Ports like **Rotterdam and Singapore** don't debate fixes like this in committee — they test them in a digital twin first. PortTwin brings that capability to Casablanca.
@@ -220,6 +222,20 @@ The Research panel applies textbook simulation methodology. Every method states 
 - Multi-day horizons and PDF board-report export
 - Multi-scenario comparison view (run 2–3 scenarios side by side)
 
+## Work with us
+
+PortTwin is part of a suite of port-operations tools built around the Port of Casablanca: truck appointments
+([TAS](https://github.com/eliem08/tas-casablanca)), gate automation ([GateWatch](https://github.com/eliem08/gatewatch)),
+berth and yard planning ([BerthWise](https://github.com/eliem08/berthwise)), a digital twin
+([PortTwin](https://github.com/eliem08/porttwin)), and a unified platform demo ([Port Ops](https://github.com/eliem08/port-ops-mvp)).
+
+It is offered to port authorities, terminal operators and logistics integrators as a **paid pilot**: calibration on
+your own data, integration with your terminal and gate systems, and a measured before/after on your operations.
+[Request a pilot conversation](https://github.com/eliem08/porttwin/issues/new?title=PortTwin%20pilot&labels=sales).
+
 ## License
 
-MIT — see [LICENSE](LICENSE).
+Proprietary. Copyright (c) 2026 Ilyass Emssaad. The source is published so that prospective customers can evaluate it:
+you may run it for 30 days on test or simulated data. Any other use, including deployment on real port operations,
+needs a written agreement. See [LICENSE](LICENSE). Versions published before this change remain under the MIT licence
+they shipped with.
